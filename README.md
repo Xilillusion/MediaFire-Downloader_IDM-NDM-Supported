@@ -20,6 +20,3 @@ Changes made in the window apply to that run and do not overwrite either file.
 ## Prerequisites
 - Install Python dependencies with `pip install -r requirements.txt`.
 - Tkinter (included with most Python installations)
-
-## Acknowledgment
-None
